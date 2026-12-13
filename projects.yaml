@@ -651,3 +651,9 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: market-data-sanity-checker
+    github_id: pacocartones/market-data-sanity-checker
+    npm_id: market-data-sanity-checker
+    category: libraries-api
+    labels: ["nodejs"]
+    description: "CLI, TypeScript SDK and GitHub Action that checks daily OHLCV, splits, dividends and fundamentals with 39 rules before a backtest or screener uses them: a 0-100 score, evidence for each finding, and a cross-provider compare."
