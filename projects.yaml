@@ -543,6 +543,11 @@ projects:
     category: courses
     homepage: "https://www.udemy.com/course/forex-algorithmic-trading-course-code-a-forex-robot/"
     description: "Build a Completely Automated Trading Robot (Expert Advisor) from scratch using MQL4 (MetaQuotes Language 4)!"
+  - name: "Hedge Fund Trend Following With Futures"
+    resource: True
+    category: courses
+    homepage: "https://www.udemy.com/course/hedge-fund-trend-following-with-futures/"
+    description: "Systematic trend following with futures, in the style of trend-following hedge funds."
 
   - name: Node.js Algo Traders
     resource: True
