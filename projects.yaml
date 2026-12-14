@@ -634,6 +634,12 @@ projects:
     category: data-services
     description: "Macroeconomic and central-bank data for 22 currencies from official sources: policy rates, inflation, GDP, jobs, bond yields, release calendar, FX and COT positioning. REST API and hosted MCP server, USD data free without a key."
 
+  - name: FlashAlpha
+    homepage: "https://flashalpha.com/docs"
+    resource: True
+    category: data-services
+    description: "Options analytics API and hosted MCP server for 6,000+ US stocks and ETFs: gamma, delta, vanna and charm exposure, key levels, volatility surfaces and Greeks. Free plan with delayed data."
+
   - name: CryptoHFTData
     homepage: "https://www.cryptohftdata.com/docs"
     resource: True
