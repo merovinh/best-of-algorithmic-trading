@@ -640,6 +640,12 @@ projects:
     category: data-services
     description: "Free historical crypto tick data from 9 exchanges: L2 order books, trades, liquidations, funding and open interest, as hourly Parquet files via Python SDK, REST or S3."
 
+  - name: Hydromancer
+    homepage: "https://hydromancer.xyz/hyperliquid-rest-api"
+    resource: True
+    category: data-services
+    description: "Hyperliquid market data infrastructure: batch REST API for wallets, positions and fills, low-latency WebSocket L2/L4 orderbook and liquidation streams, and a free S3 historical Parquet archive."
+
   - name: Equibles
     github_id: daniel3303/Equibles
     homepage: "https://equibles.com/mcp"
