@@ -651,3 +651,9 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: dhan-gateway
+    github_id: n1ftyn1k/dhan-gateway
+    pypi_id: dhan-gateway
+    category: libraries-api
+    labels: ["python"]
+    description: "Self-hosted REST gateway for India's DhanHQ broker API: daily TOTP token renewal and cached, rate-limited NSE/BSE index option chains with Greeks, expiries and OHLC"
