@@ -502,6 +502,16 @@ projects:
     category: youtube
     homepage: "https://www.youtube.com/@ecoengineering7535"
     description: "Algorithmic trading and optimizing the trading strategies by using MQL and Python languages"
+  - name: Unbiased Trading
+    resource: True
+    category: youtube
+    homepage: "https://www.youtube.com/@UnbiasedTradingGoshawk"
+    description: "I'm Mounir. I've been trading since I was 18 and I run algos now."
+  - name: Algovibes
+    resource: True
+    category: youtube
+    homepage: "https://www.youtube.com/@Algovibes"
+    description: "Python, Data Science, and quantitative techniques applied to Finance, Crypto, Trading, and Machine Learning"
     
   - name: Algorithmic Trading A-Z with Python, Machine Learning & AWS
     resource: True
