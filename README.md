@@ -67,7 +67,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 
 <details><summary><b><a href="https://github.com/freqtrade/freqtrade">Freqtrade</a></b> (🥇33 ·  ⭐ 58K) - Free, open source crypto trading bot. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/freqtrade/freqtrade) (👨‍💻 410 · 🔀 12K · 📦 160 · 📋 5.7K - 0% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/freqtrade/freqtrade) (👨‍💻 410 · 🔀 12K · 📦 160 · 📋 5.7K - 0% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/freqtrade/freqtrade
@@ -75,7 +75,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/QuantConnect/Lean">Lean</a></b> (🥇31 ·  ⭐ 23K) - Lean Algorithmic Trading Engine by QuantConnect (Python, C#). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1200px-Logo_C_sharp.svg.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/QuantConnect/Lean) (👨‍💻 250 · 🔀 5.4K · 📦 24 · 📋 4K - 9% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/QuantConnect/Lean) (👨‍💻 250 · 🔀 5.4K · 📦 24 · 📋 4K - 9% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/QuantConnect/Lean
@@ -107,7 +107,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/OpenByteInc/QuantDinger">QuantDinger</a></b> (🥈25 ·  ⭐ 14K) - The most complete open-source, self-hosted Agentic Trading.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/OpenByteInc/QuantDinger) (👨‍💻 37 · 🔀 2.9K · 📥 80 · 📋 170 - 14% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/OpenByteInc/QuantDinger) (👨‍💻 37 · 🔀 2.9K · 📥 98 · 📋 170 - 13% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/OpenByteInc/QuantDinger
@@ -123,7 +123,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/jesse-ai/jesse">Jesse</a></b> (🥈23 ·  ⭐ 8.9K) - An advanced trading bot written in Python. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/jesse-ai/jesse) (👨‍💻 66 · 🔀 1.3K · 📦 6 · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/jesse-ai/jesse) (👨‍💻 66 · 🔀 1.3K · 📦 6 · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/jesse-ai/jesse
@@ -131,7 +131,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/alexanderwanyoike/the0">the0</a></b> (🥈23 ·  ⭐ 440) - Open Source Algorithmic Trading Engine. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_rust_icon_130185.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2148/PNG/512/c_icon_132529.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1200px-Logo_C_sharp.svg.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/alexanderwanyoike/the0) (👨‍💻 10 · 🔀 62 · 📥 1.7K · 📋 58 - 12% open · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/alexanderwanyoike/the0) (👨‍💻 11 · 🔀 63 · 📥 1.7K · 📋 58 - 8% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/alexanderwanyoike/the0
@@ -139,7 +139,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/billpwchan/futu_algo">futu_algo</a></b> (🥉18 ·  ⭐ 630) - Hong Kong equities on the Futu OpenAPI: one strategy class.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/billpwchan/futu_algo) (👨‍💻 5 · 🔀 190 · 📥 13 · ⏱️ 09.12.2026):
+- [GitHub](https://github.com/billpwchan/futu_algo) (👨‍💻 5 · 🔀 190 · 📥 14 · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/billpwchan/futu_algo
@@ -195,7 +195,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 
 <details><summary><b><a href="https://github.com/ccxt/ccxt">CCXT</a></b> (🥇47 ·  ⭐ 45K) - A unified trading API with more than 100 crypto exchanges and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_php_icon_130266.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/ccxt/ccxt) (👨‍💻 970 · 🔀 8.8K · 📥 160 · 📦 13K · 📋 12K - 2% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/ccxt/ccxt) (👨‍💻 970 · 🔀 8.8K · 📥 170 · 📦 13K · 📋 12K - 2% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/ccxt/ccxt
@@ -212,7 +212,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 	```
 	git clone https://github.com/sieblyio/binance
 	```
-- [npm](https://www.npmjs.com/package/binance) (📥 56K / month):
+- [npm](https://www.npmjs.com/package/binance) (📥 55K / month):
 	```
 	npm install binance
 	```
@@ -224,7 +224,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 	```
 	git clone https://github.com/sieblyio/bybit-api
 	```
-- [npm](https://www.npmjs.com/package/bybit-api) (📥 63K / month):
+- [npm](https://www.npmjs.com/package/bybit-api) (📥 62K / month):
 	```
 	npm install bybit-api
 	```
@@ -239,7 +239,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/stefan-jansen/machine-learning-for-trading">machine-learning-for-trading</a></b> (🥈27 ·  ⭐ 22K) - Code for Machine Learning for Trading, 3rd edition.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) (👨‍💻 19 · 🔀 4.5K · 📥 3.3K · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) (👨‍💻 19 · 🔀 4.5K · 📥 3.5K · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/stefan-jansen/machine-learning-for-trading
@@ -287,7 +287,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://equibles.com/mcp">Equibles</a></b> (🥈20 ·  ⭐ 260) - US stock market data over a hosted MCP server and a REST API:.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1200px-Logo_C_sharp.svg.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/daniel3303/Equibles) (👨‍💻 8 · 🔀 36 · 📋 470 - 6% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/daniel3303/Equibles) (👨‍💻 8 · 🔀 36 · 📋 470 - 6% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/daniel3303/Equibles
@@ -295,7 +295,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/nkaz001/hftbacktest">hftbacktest</a></b> (🥉19 ·  ⭐ 5.2K · 💤) - Free, open source, a high frequency trading and market.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_rust_icon_130185.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/nkaz001/hftbacktest) (👨‍💻 25 · 🔀 980 · 📦 7 · 📋 210 - 4% open · ⏱️ 23.12.2025):
+- [GitHub](https://github.com/nkaz001/hftbacktest) (👨‍💻 25 · 🔀 990 · 📦 7 · 📋 210 - 4% open · ⏱️ 23.12.2025):
 
 	```
 	git clone https://github.com/nkaz001/hftbacktest
@@ -319,7 +319,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/initial-d/ml-quant-trading">ml-quant-trading</a></b> (🥉17 ·  ⭐ 120) - PyTorch research stack for multi-factor modeling,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/initial-d/ml-quant-trading) (👨‍💻 13 · 🔀 43 · 📥 23 · 📋 32 - 25% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/initial-d/ml-quant-trading) (👨‍💻 13 · 🔀 43 · 📥 23 · 📋 32 - 25% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/initial-d/ml-quant-trading
@@ -327,7 +327,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 </details>
 <details><summary><b><a href="https://github.com/0xArchiveIO/0xarchive-quant">0xArchive Backtest</a></b> (🥉15 ·  ⭐ 100) - Hyperliquid perpetuals backtesting with a Rust.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_rust_icon_130185.png" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/0xArchiveIO/0xarchive-quant) (👨‍💻 3 · 🔀 14 · 📋 4 - 25% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/0xArchiveIO/0xarchive-quant) (👨‍💻 3 · 🔀 14 · 📋 4 - 25% open · ⏱️ 17.12.2026):
 
 	```
 	git clone https://github.com/0xArchiveIO/0xarchive-quant
@@ -353,7 +353,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 
 - <b><a href="https://github.com/quantopian/zipline">zipline</a></b> (🥇29 ·  ⭐ 20K · 💀) - Zipline, a Pythonic Algorithmic Trading Library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/mementum/backtrader">backtrader</a></b> (🥈23 ·  ⭐ 24K · 💀) - Python Backtesting library for trading strategies. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/sieblyio/bitget-api">Node.js & Typescript Bitget API SDK</a></b> (🥈23 ·  ⭐ 77) - JavaScript & Node.js SDK for the Bitget APIs and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sieblyio/bitget-api">Node.js & Typescript Bitget API SDK</a></b> (🥈23 ·  ⭐ 76) - JavaScript & Node.js SDK for the Bitget APIs and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/sieblyio/coinbase-api">Node.js & Typescript Coinbase API SDK</a></b> (🥈23 ·  ⭐ 28) - JavaScript & Node.js SDK for the complete Coinbase.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/scrtlabs/catalyst">Catalyst</a></b> (🥈20 ·  ⭐ 2.6K · 💀) - An Algorithmic Trading Library for Crypto-Assets in Python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/sieblyio/kucoin-api">Node.js & Typescript KuCoin API SDK</a></b> (🥈20 ·  ⭐ 16) - Node.js & JavaScript SDK for Kucoin REST APIs &.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
@@ -364,7 +364,7 @@ This curated list contains 130 awesome open-source projects with a total of 380K
 - <b><a href="https://github.com/sieblyio/htx-api">Node.js & Typescript HTX API SDK</a></b> (🥉17 ·  ⭐ 3) - Complete JavaScript & Node.js SDK for HTXs REST APIs.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/hugues31/coinnect">Coinnect</a></b> (🥉16 ·  ⭐ 160 · 💀) - Coinnect is a Rust library aiming to provide a complete access.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_rust_icon_130185.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/sieblyio/hyperliquid-api">Node.js & Typescript Hyperliquid API SDK</a></b> (🥉15 ·  ⭐ 5 · 🐣) - Complete Hyperliquid JavaScript SDK for REST APIs &.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/binance-exchange/binance-java-api">binance-java-api</a></b> (🥉14 ·  ⭐ 820 · 💀) - binance-java-api is a lightweight Java library for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/195/PNG/256/Java_23404.png" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/binance-exchange/binance-java-api">binance-java-api</a></b> (🥉14 ·  ⭐ 810 · 💀) - binance-java-api is a lightweight Java library for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://cdn.icon-icons.com/icons2/195/PNG/256/Java_23404.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/binance-exchange/binance-api-node">binance-api-node</a></b> (🥉13 ·  ⭐ 560 · 💀) - A complete and heavily tested API wrapper for the.. <code>❗Unlicensed</code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/aloysius-pgast/crypto-exchanges-gateway">crypto-exchanges-gateway</a></b> (🥉12 ·  ⭐ 610 · 💀) - Your gateway to the world of crypto !. <code>❗Unlicensed</code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code>
 - <b><a href="https://github.com/zbarge/stocklook">stocklook</a></b> (🥉9 ·  ⭐ 170 · 💀) - crypto currency library for trading & market making bots,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
@@ -448,23 +448,23 @@ _Hosted commercial services without open-source code. Listed for reference, not 
 </details>
 <details><summary><b><a href="https://github.com/be-thomas/OpenPineScript">OpenPineScript</a></b> (🥉14 ·  ⭐ 100) - Pine Script v1v6 compiler and runtime: indicators and.. <code><a href="http://bit.ly/2M0xdwT">❗️GPL-3.0</a></code> <code><img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/nodejs_plain_logo_icon_146409.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_js_official_icon_130509.png" style="display:inline;" width="13" height="13"></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/be-thomas/OpenPineScript) (👨‍💻 2 · 🔀 22 · ⏱️ 05.12.2026):
+- [GitHub](https://github.com/be-thomas/OpenPineScript) (👨‍💻 2 · 🔀 23 · ⏱️ 05.12.2026):
 
 	```
 	git clone https://github.com/be-thomas/OpenPineScript
 	```
-- [PyPi](https://pypi.org/project/openpinescript) (📥 580 / month):
+- [PyPi](https://pypi.org/project/openpinescript) (📥 570 / month):
 	```
 	pip install openpinescript
 	```
-- [npm](https://www.npmjs.com/package/openpinescript) (📥 2.3K / month):
+- [npm](https://www.npmjs.com/package/openpinescript) (📥 2.4K / month):
 	```
 	npm install openpinescript
 	```
 </details>
 <details><summary><b><a href="https://github.com/simonro/Edge-GEX-Lab">Edge GEX Lab</a></b> (🥉12 ·  ⭐ 130 · 🐣) - A free, local live map of option gamma exposure (GEX) for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code></summary>
 
-- [GitHub](https://github.com/simonro/Edge-GEX-Lab) (👨‍💻 3 · 🔀 34 · 📥 210 · ⏱️ 11.12.2026):
+- [GitHub](https://github.com/simonro/Edge-GEX-Lab) (👨‍💻 3 · 🔀 35 · 📥 230 · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/simonro/Edge-GEX-Lab
