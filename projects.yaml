@@ -58,6 +58,12 @@ labels:
     description: "Telegram"
 
 projects:
+  - name: PhotonTest
+    github_id: photon-research/photontest
+    pypi_id: photontest
+    category: bots-frameworks
+    labels: ["python", "rust"]
+    description: "Open-source backtester for your own Linux server: RealTest-style .rts scripts or Python, a Rust core and an MCP server for AI agents. Live trading on the same engine is a paid add-on."
   - name: Sharpen
     github_id: bigcan/sharpen
     category: bots-frameworks
