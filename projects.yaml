@@ -677,3 +677,9 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: SignalCheckerHQ MCP server
+    github_id: signalcheckerhq/mcp-server
+    homepage: "https://signalcheckerhq.org/mcp-server/?ref=best-of-algotrading"
+    category: libraries-api
+    labels: ["js"]
+    description: "Free read-only remote MCP server (no key) that replays crypto signal calls on real exchange prices after fees, plus liquidation price, position size and how often each leverage was liquidated."
