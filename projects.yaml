@@ -118,6 +118,11 @@ projects:
     npm_id: ccxt
     category: libraries-api
     labels: ["python", "nodejs", "php"]
+  - name: bytx
+    github_id: byttrade-org/bytx
+    pypi_id: bytx
+    category: libraries-api
+    labels: ["python"]
   - name: binance-api-node
     github_id: binance-exchange/binance-api-node
     category: libraries-api
