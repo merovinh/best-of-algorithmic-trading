@@ -677,3 +677,8 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+
+  - name: Pine Strategies Backtested
+    github_id: xozxro/pine-strategies-backtested
+    category: ta
+    description: "Pine Script v6 strategies and indicators with source and 10-year SPY backtest results, costs included."
