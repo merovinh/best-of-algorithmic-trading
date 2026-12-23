@@ -350,6 +350,12 @@ projects:
     category: ta
     labels: ["nodejs", "js", "python"]
     description: "Pine Script v1–v6 compiler and runtime: indicators and strategy backtests on your own OHLCV data in Node.js, the browser or Python (PyPI wrapper over the same engine). GPL-3.0."
+
+  - name: GigaBTC
+    github_id: gigabtc-research/gigabtc-model
+    category: ta
+    labels: ["python"]
+    description: "Open-source (MIT) walk-forward structural and non-parametric quantile model for long-horizon Bitcoin price forecasting, with a non-repainting TradingView Pine Script v6 indicator and ports for GoCharting (Lipi v2), MetaTrader 5 (MQL5) and QuantConnect."
     
   - name: ALGO TRADING CHEAT CODES
     resource: True
