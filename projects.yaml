@@ -677,3 +677,9 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: tradovate-client
+    github_id: QuantQJ/tradovate-client
+    pypi_id: tradovate-client
+    category: libraries-api
+    labels: ["python"]
+    description: "Client for the Tradovate futures REST and WebSocket APIs: orders, positions, fills and market data, with token renewal."
