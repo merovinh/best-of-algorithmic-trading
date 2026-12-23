@@ -118,6 +118,12 @@ projects:
     npm_id: ccxt
     category: libraries-api
     labels: ["python", "nodejs", "php"]
+  - name: anybroker
+    github_id: QuantQJ/anybroker
+    pypi_id: anybroker
+    category: libraries-api
+    labels: ["python"]
+    description: "One order, position and account interface over Tradovate, Interactive Brokers, Alpaca and CCXT, with TradingView alert routing."
   - name: binance-api-node
     github_id: binance-exchange/binance-api-node
     category: libraries-api
