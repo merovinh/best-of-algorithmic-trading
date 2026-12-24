@@ -677,3 +677,8 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: Nyria
+    homepage: "https://nyria.io"
+    resource: True
+    category: data-services
+    description: "Automates TradingView, Discord, Telegram and AI agent (MCP) trade alerts into your own broker or exchange account. Free paper trading."
