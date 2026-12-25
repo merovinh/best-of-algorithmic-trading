@@ -350,6 +350,11 @@ projects:
     category: ta
     labels: ["nodejs", "js", "python"]
     description: "Pine Script v1–v6 compiler and runtime: indicators and strategy backtests on your own OHLCV data in Node.js, the browser or Python (PyPI wrapper over the same engine). GPL-3.0."
+
+  - name: FibAlgo Free TradingView Indicators
+    github_id: FibAlgo/free-tradingview-indicators
+    category: ta
+    description: "Open-source Pine Script v6 indicators: order blocks, fair value gaps, liquidity levels, market structure and killzones. Several show their result next to a control group."
     
   - name: ALGO TRADING CHEAT CODES
     resource: True
