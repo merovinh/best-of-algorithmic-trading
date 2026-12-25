@@ -677,3 +677,8 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: Chronal
+    github_id: nazeeh111/chronal
+    category: libraries-api
+    labels: ["python"]
+    description: "Test portfolio strategies with simulated trades, train-only models and an offline research terminal."
