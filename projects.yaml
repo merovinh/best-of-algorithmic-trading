@@ -677,3 +677,9 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+  - name: tradecosts
+    github_id: Maniacal-dev/tradecosts
+    category: libraries-api
+    labels: ["python"]
+    description: "Command-line tool and library that shows what fees, slippage and funding take from a trade or a strategy."
+    
