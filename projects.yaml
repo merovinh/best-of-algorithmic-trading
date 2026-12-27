@@ -600,6 +600,13 @@ projects:
     labels: ["cplusplus", "python"]
     description: "C++23 framework for 43 crypto exchanges: live market data through one interface over shared memory, paper trading against a simulated exchange, an options desk and a web terminal with merged order books. LGPL-3.0."
 
+  - name: OpenGrid
+    github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
+    homepage: "https://opengrid.us"
+    category: bots-frameworks
+    labels: ["nodejs"]
+    description: "TypeScript and Python examples and client configs for the hosted OpenGrid MCP server, letting AI agents automate non-custodial trading strategies across multi-chain crypto and stocks, with free paper trading and free Solana devnet paper leverage. MIT."
+
   - name: gs-quant
     github_id: goldmansachs/gs-quant
     category: libraries-api
