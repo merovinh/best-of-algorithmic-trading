@@ -599,6 +599,11 @@ projects:
     category: bots-frameworks
     labels: ["cplusplus", "python"]
     description: "C++23 framework for 43 crypto exchanges: live market data through one interface over shared memory, paper trading against a simulated exchange, an options desk and a web terminal with merged order books. LGPL-3.0."
+  - name: lighter-mm
+    github_id: Mine-FNL/lighter-mm
+    category: bots-frameworks
+    labels: ["python"]
+    description: "Market-making bot for the Lighter venue that quotes both sides with inventory-aware spreads and places real orders on mainnet, so it needs API credentials in a gitignored env file. MIT."
 
   - name: gs-quant
     github_id: goldmansachs/gs-quant
