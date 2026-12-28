@@ -58,6 +58,12 @@ labels:
     description: "Telegram"
 
 projects:
+  - name: Trading Bot Checker
+    github_id: 0dtebot/trading-bot-checker
+    pypi_id: trading-bot-checker
+    category: libraries-api
+    labels: ["python"]
+    description: "Offline static safety scan for your own Python trading bot: unconfirmed exits, half-day close times, empty position reads treated as flat, duplicate orders and swallowed errors, with file and line."
   - name: Sharpen
     github_id: bigcan/sharpen
     category: bots-frameworks
