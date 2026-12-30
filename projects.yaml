@@ -690,3 +690,7 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open-source backtesting engine with vectorized portfolio research, order simulation and walk-forward validation."
+  - name: Open Exchange match
+    github_id: openexch/match
+    category: libraries-api
+    description: "Deterministic exchange matching engine in Java with price-time priority, replicated across three nodes with Raft on Aeron Cluster."
