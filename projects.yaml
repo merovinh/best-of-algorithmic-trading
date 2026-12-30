@@ -677,3 +677,10 @@ projects:
     category: libraries-api
     labels: ["python"]
     description: "Open corpus of ~2,700 crypto trading strategies with staged validation report cards"
+
+  - name: QuantJourney Backtester
+    github_id: QuantJourneyOrg/quantjourney-bt
+    pypi_id: quantjourney-bt
+    category: libraries-api
+    labels: ["python"]
+    description: "Open-source backtesting engine with vectorized portfolio research, order simulation and walk-forward validation."
