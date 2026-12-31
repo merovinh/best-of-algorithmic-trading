@@ -119,6 +119,12 @@ projects:
     pypi_id: pykalshi
     category: libraries-api
     labels: ["python"]
+  - name: preddata-sdk
+    github_id: sardaukardsb/preddata-sdk
+    pypi_id: preddata-sdk
+    category: libraries-api
+    labels: ["python"]
+    description: "Python client and deterministic L2 order-book replayers for prediction and perp market Parquet archives (Polymarket, Kalshi, Hyperliquid, PopDEX). MIT licensed; keyless 1st-of-month samples, paid full archive."
   - name: CCXT
     github_id: ccxt/ccxt
     npm_id: ccxt
