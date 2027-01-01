@@ -694,3 +694,8 @@ projects:
     github_id: openexch/match
     category: libraries-api
     description: "Deterministic exchange matching engine in Java with price-time priority, replicated across three nodes with Raft on Aeron Cluster."
+  - name: Intraday Aviary
+    github_id: shwetd19/intraday-aviary
+    category: bots-frameworks
+    labels: ["nodejs"]
+    description: "Paper-first TypeScript lab for intraday bots on India's NSE via Zerodha Kite Connect: live feed, dashboard, minute-data replays and results reported net of charges."
