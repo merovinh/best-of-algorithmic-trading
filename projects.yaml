@@ -694,3 +694,10 @@ projects:
     github_id: openexch/match
     category: libraries-api
     description: "Deterministic exchange matching engine in Java with price-time priority, replicated across three nodes with Raft on Aeron Cluster."
+
+  - name: garuda-mt5-bot
+    github_id: backburner036-prog/garuda-mt5-bot
+    category: bots-frameworks
+    labels: ["python"]
+    license: MIT
+    description: "Demo-only MetaTrader 5 bot (scalp + Donchian) with honest backtest numbers and blow-up warnings printed in the README; dry-run default, mock-tested, no broker credentials needed to evaluate."
