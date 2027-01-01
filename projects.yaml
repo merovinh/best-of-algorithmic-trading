@@ -58,6 +58,11 @@ labels:
     description: "Telegram"
 
 projects:
+  - name: FactorWeave-Quant
+    github_id: 635858793/FactorWeave-Quant
+    category: bots-frameworks
+    labels: ["python"]
+    description: "Python+PyQt open-source quant system for A-shares with causal backtesting gates (next-bar execution, price-limit/T+1/suspension checks, adjustment-factor fixes), DuckDB storage and an audit-ledger workflow."
   - name: PhotonTest
     github_id: photon-research/photontest
     pypi_id: photontest
